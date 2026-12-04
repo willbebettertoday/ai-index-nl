@@ -1,11 +1,23 @@
 trade,town,measurement,answers_in_town,name,answers_with_name,answers_chatgpt,answers_aio,answers_aimode
-accountants,Almere,november 2026,11,A-Fiscaal,5,3,1,1
-accountants,Almere,november 2026,11,ZJ Advies,4,3,0,1
-accountants,Almere,november 2026,11,AAKV Accountants,3,1,2,0
-accountants,Almere,november 2026,11,Admini-Desk,3,3,0,0
-accountants,Almere,november 2026,11,Digamma,3,1,0,2
-accountants,Almere,november 2026,11,DK Accountants & Adviseurs,3,1,1,1
-accountants,Almere,november 2026,11,Flynth Almere,3,0,2,1
+accountants,Alkmaar,december 2026,12,FIT Administraties B.V.,4,3,1,0
+accountants,Alkmaar,december 2026,12,Lammers Administratie & Advies,4,3,1,0
+accountants,Alkmaar,december 2026,12,RSM,4,1,2,1
+accountants,Alkmaar,december 2026,12,Winkelaar Administratie,3,0,1,2
+accountants,Alkmaar,december 2026,12,Administratiekantoor HFD,2,0,1,1
+accountants,Alkmaar,december 2026,12,BDO Alkmaar,2,0,1,1
+accountants,Alkmaar,december 2026,12,Financieel Centrum Alkmaar,2,2,0,0
+accountants,Almere,december 2026,12,ZJ Advies,6,1,2,3
+accountants,Almere,december 2026,12,Admini-Desk,5,3,2,0
+accountants,Almere,december 2026,12,Digamma,5,3,1,1
+accountants,Almere,december 2026,12,Administratiekantoor ACK,2,2,0,0
+accountants,Almere,december 2026,12,Adminnovation B.V.,2,1,1,0
+accountants,Almere,december 2026,12,Flynth Almere,2,0,1,1
+accountants,Almere,december 2026,12,IFS Finance,2,1,1,0
+accountants,Alphen aan den Rijn,december 2026,11,Administratiekantoor TIDAK B.V.,5,3,2,0
+accountants,Alphen aan den Rijn,december 2026,11,Done NL,5,2,2,1
+accountants,Alphen aan den Rijn,december 2026,11,Flynth Alphen aan den Rijn,3,1,1,1
+accountants,Alphen aan den Rijn,december 2026,11,SDJ Finance,3,3,0,0
+accountants,Alphen aan den Rijn,december 2026,11,NAHV Accountants,2,1,1,0
 accountants,Amsterdam,november 2026,24,Van Passe,9,3,2,4
 accountants,Amsterdam,november 2026,24,FinWoo Bookkeeping & Tax,6,5,1,0
 accountants,Amsterdam,november 2026,24,AA Accountancy Amsterdam,5,5,0,0
@@ -13,6 +25,11 @@ accountants,Amsterdam,november 2026,24,Tavares Administraties,5,5,0,0
 accountants,Amsterdam,november 2026,24,CONTAS Accounting & Tax Services,4,4,0,0
 accountants,Amsterdam,november 2026,24,Peter Brink,4,0,2,2
 accountants,Amsterdam,november 2026,24,Wetaxus B.V.,4,2,1,1
+accountants,Apeldoorn,december 2026,12,Dallinga Administraties,8,4,1,3
+accountants,Apeldoorn,december 2026,12,Boon Accountants,5,1,2,2
+accountants,Apeldoorn,december 2026,12,Helmer Finance B.V.,5,4,1,0
+accountants,Apeldoorn,december 2026,12,Administratiekantoor Oosterkamp Finance,3,2,0,1
+accountants,Apeldoorn,december 2026,12,KRC Van Elderen,3,1,1,1
 accountants,Baarn,november 2026,12,Duurzaam administratie en advies B.V.,8,4,2,2
 accountants,Baarn,november 2026,12,Kooij & Sieben Administratie en Advies,6,1,3,2
 accountants,Baarn,november 2026,12,ZM Groep (Zwart Mul),6,2,2,2
@@ -25,13 +42,13 @@ accountants,Bodegraven,november 2026,12,BoekMar Bodegraven,6,4,2,0
 accountants,Bodegraven,november 2026,12,Administratiekantoor Terlouw,4,2,1,1
 accountants,Bodegraven,november 2026,12,De Waal Accountants,4,1,2,1
 accountants,Bodegraven,november 2026,12,Slof & Wildenburg,4,0,3,1
-accountants,Breda,november 2026,11,Fiddelers,7,4,1,2
-accountants,Breda,november 2026,11,Administratiekantoor PTFS,3,2,0,1
-accountants,Breda,november 2026,11,Dijksterhuis,3,2,1,0
-accountants,Breda,november 2026,11,PNA Administratie,3,2,1,0
-accountants,Breda,november 2026,11,216 Accountants,2,1,1,0
-accountants,Breda,november 2026,11,Flynth Breda,2,0,1,1
-accountants,Breda,november 2026,11,Van Oers,2,2,0,0
+accountants,Breda,december 2026,12,Flynth Breda,5,1,2,2
+accountants,Breda,december 2026,12,Van Oers,5,2,2,1
+accountants,Breda,december 2026,12,Administratiekantoor PTFS,4,2,1,1
+accountants,Breda,december 2026,12,216 Accountants,3,2,1,0
+accountants,Breda,december 2026,12,A.C. Koijen & Partners,3,0,3,0
+accountants,Breda,december 2026,12,Baker Tilly,3,0,2,1
+accountants,Breda,december 2026,12,Dijksterhuis,3,2,1,0
 accountants,Bussum,november 2026,12,Moore MKW Bussum,7,2,3,2
 accountants,Bussum,november 2026,12,Accountantskantoor C.J. van Beek & Co,6,3,3,0
 accountants,Bussum,november 2026,12,Cijferplan,5,3,2,0
@@ -59,6 +76,13 @@ accountants,Drunen,november 2026,11,Elshout Kühn Administratiekantoor B.V.,9,3,
 accountants,Drunen,november 2026,11,Rodru Administratie's B.V.,8,3,2,3
 accountants,Drunen,november 2026,11,AMN Drunen,5,2,3,0
 accountants,Drunen,november 2026,11,FACT Finance B.V.,5,3,2,0
+accountants,Ede,december 2026,12,EasyMKB Ede,7,3,2,2
+accountants,Ede,december 2026,12,Boschland Accountants en Adviseurs,4,2,0,2
+accountants,Ede,december 2026,12,CROP accountants & adviseurs,4,2,1,1
+accountants,Ede,december 2026,12,Conquis,3,0,1,2
+accountants,Ede,december 2026,12,Countus Accountants & Adviseurs,3,1,0,2
+accountants,Ede,december 2026,12,Spelt Financiële Adviseurs,3,2,0,1
+accountants,Ede,december 2026,12,WEL Advies B.V.,3,1,1,1
 accountants,Eindhoven,november 2026,12,Stadijn,5,2,1,2
 accountants,Eindhoven,november 2026,12,Yildiz & Partners,4,3,1,0
 accountants,Eindhoven,november 2026,12,Flynth Eindhoven,3,1,1,1
@@ -66,6 +90,13 @@ accountants,Eindhoven,november 2026,12,Profinancials,3,1,1,1
 accountants,Eindhoven,november 2026,12,Administratiekantoor DEGENER,2,2,0,0
 accountants,Eindhoven,november 2026,12,Bent Accountants en Belastingadviseurs,2,0,2,0
 accountants,Eindhoven,november 2026,12,Joanknecht,2,0,2,0
+accountants,Enschede,december 2026,12,Count-On,8,4,3,1
+accountants,Enschede,december 2026,12,Moore MKW Enschede,5,2,2,1
+accountants,Enschede,december 2026,12,Paper Trail Administratie & Belastingadvies,5,2,1,2
+accountants,Enschede,december 2026,12,Boesjes Business Financials,4,2,1,1
+accountants,Enschede,december 2026,12,Flynth Enschede,3,0,1,2
+accountants,Enschede,december 2026,12,Holl en Gort Accountants BV,3,2,1,0
+accountants,Enschede,december 2026,12,Two Point Administration,3,1,0,2
 accountants,Ermelo,november 2026,11,AGO financieel en fiscaal advies,8,4,2,2
 accountants,Ermelo,november 2026,11,Inzicht fiscalisten & accountants,7,4,2,1
 accountants,Ermelo,november 2026,11,Kok Belastingadviseurs,5,2,1,2
@@ -150,6 +181,12 @@ accountants,Oss,november 2026,12,Yurt Finance & Advies,4,2,1,1
 accountants,Oss,november 2026,12,De Kleijne & Janssen,3,0,2,1
 accountants,Oss,november 2026,12,DSS Accountants,3,1,1,1
 accountants,Oss,november 2026,12,LvM Accountancy,3,1,2,0
+accountants,Purmerend,december 2026,12,Waterland Accountants & Adviseurs B.V.,6,2,1,3
+accountants,Purmerend,december 2026,12,Lourens Administratie,5,3,1,1
+accountants,Purmerend,december 2026,12,KramerKuiper accountants,4,1,1,2
+accountants,Purmerend,december 2026,12,Linschoten Administraties & Advies,4,2,2,0
+accountants,Purmerend,december 2026,12,Bakker Financieel Adviseurs B.V.,3,1,1,1
+accountants,Purmerend,december 2026,12,RVB Accountancy & Advies B.V.,3,1,2,0
 accountants,Schagen,november 2026,12,G&P Accountants en Adviseurs,8,4,2,2
 accountants,Schagen,november 2026,12,Finovion administratiekantoor Schagen,6,1,3,2
 accountants,Schagen,november 2026,12,Flynth Schagen,5,1,1,3

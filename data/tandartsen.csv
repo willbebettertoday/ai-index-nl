@@ -1,4 +1,11 @@
 trade,town,measurement,answers_in_town,name,answers_with_name,answers_chatgpt,answers_aio,answers_aimode
+tandartsen,Alkmaar,december 2026,12,Mondzorg Kieskeurig,7,3,2,2
+tandartsen,Alkmaar,december 2026,12,Tandartspraktijk G. Ekkers,6,2,3,1
+tandartsen,Alkmaar,december 2026,12,De Mare Tandartspraktijk,5,1,2,2
+tandartsen,Alkmaar,december 2026,12,TCN,4,1,2,1
+tandartsen,Alkmaar,december 2026,12,Tandarts De Viaanse Molen,3,1,2,0
+tandartsen,Alkmaar,december 2026,12,"Tandarts- en Mondhygiënistenpraktijk ""de Hoef""",3,2,0,1
+tandartsen,Alkmaar,december 2026,12,Tandartsenpraktijk Hajema & van Kan,3,0,2,1
 tandartsen,Almere,november 2026,12,Dentamore,5,1,1,3
 tandartsen,Almere,november 2026,12,Dental Clinics Almere,4,1,3,0
 tandartsen,Almere,november 2026,12,Tandmere,4,2,1,1
@@ -6,6 +13,13 @@ tandartsen,Almere,november 2026,12,Dental Center Almere,3,1,2,0
 tandartsen,Almere,november 2026,12,Mondzorg Poli Almere,3,1,1,1
 tandartsen,Almere,november 2026,12,Narcose Dental,3,1,2,0
 tandartsen,Almere,november 2026,12,Welldent Tandzorg,3,1,2,0
+tandartsen,Alphen aan den Rijn,december 2026,12,Tandheelkundig Centrum Molenvliet,5,2,2,1
+tandartsen,Alphen aan den Rijn,december 2026,12,Aquarijn Tandartsen,4,3,1,0
+tandartsen,Alphen aan den Rijn,december 2026,12,DuTand,3,2,1,0
+tandartsen,Alphen aan den Rijn,december 2026,12,Oude Rijn Tandartsen,3,1,1,1
+tandartsen,Alphen aan den Rijn,december 2026,12,Tandartsenpraktijk Appelenburg,3,1,1,1
+tandartsen,Alphen aan den Rijn,december 2026,12,Tandheelkundig Centrum Koraalzwam,3,2,1,0
+tandartsen,Alphen aan den Rijn,december 2026,12,Tandheelkundig Centrum Vitalis,3,1,1,1
 tandartsen,Amsterdam,november 2026,12,Oostenburg Tandartsen,4,1,1,2
 tandartsen,Amsterdam,november 2026,12,Dental365 Amsterdam,3,1,2,0
 tandartsen,Amsterdam,november 2026,12,Lassus Tandartsen,3,2,1,0
@@ -24,16 +38,21 @@ tandartsen,Beverwijk,november 2026,11,TCN Beverwijk (Tandheelkundig Centrum Nede
 tandartsen,Beverwijk,november 2026,11,Tandartspraktijk Eldental,4,3,1,0
 tandartsen,Beverwijk,november 2026,11,Tandartspraktijk Key,4,2,1,1
 tandartsen,Beverwijk,november 2026,11,Tandartspraktijk Wijkerbaan,4,1,2,1
+tandartsen,Breda,december 2026,12,Centrum voor Tandheelkunde Breda,6,2,3,1
+tandartsen,Breda,december 2026,12,Mondzorg Clinics Breda,6,2,2,2
+tandartsen,Breda,december 2026,12,Mondzorg TRIDENZO,5,3,1,1
+tandartsen,Breda,december 2026,12,Tandartspraktijk Brandebeemd,5,1,3,1
+tandartsen,Breda,december 2026,12,Tandartsenpraktijk Belcrum,4,1,2,1
 tandartsen,De Bilt,november 2026,11,Tandartspraktijk Het Oude Dorp,8,4,3,1
 tandartsen,De Bilt,november 2026,11,Tandartspraktijk Dentallogics,7,3,2,2
 tandartsen,De Bilt,november 2026,11,TandinZicht De Bilt,7,1,3,3
 tandartsen,De Bilt,november 2026,11,Tandartspraktijk Hagesteijn,5,3,2,0
 tandartsen,De Bilt,november 2026,11,Tandartspraktijk Heeren,2,0,0,2
-tandartsen,Delft,november 2026,12,Dentalways,8,3,3,2
-tandartsen,Delft,november 2026,12,De Delftse Tandartspraktijk,6,2,3,1
-tandartsen,Delft,november 2026,12,De Tandartsengroep Delft,6,1,3,2
-tandartsen,Delft,november 2026,12,Tandartspraktijk Kerstholt,5,2,2,1
-tandartsen,Delft,november 2026,12,Pareldent Tandartsenpraktijk Delft,3,3,0,0
+tandartsen,Delft,december 2026,12,Dentalways,8,2,4,2
+tandartsen,Delft,december 2026,12,De Tandartsengroep Delft,5,1,3,1
+tandartsen,Delft,december 2026,12,Pareldent Tandartsenpraktijk Delft,5,3,1,1
+tandartsen,Delft,december 2026,12,Tandartspraktijk Kerstholt,5,2,2,1
+tandartsen,Delft,december 2026,12,Dental Clinics Delft,4,1,3,0
 tandartsen,Den Bosch,november 2026,12,Mondzorg Clinics Den Bosch,6,3,2,1
 tandartsen,Den Bosch,november 2026,12,Staas & Bergmans Tandartsenpraktijk,4,2,2,0
 tandartsen,Den Bosch,november 2026,12,Tandartsen Paleiskwartier,4,1,1,2
@@ -58,12 +77,12 @@ tandartsen,Drachten,november 2026,12,Tandartspraktijk De Tandwachters,8,4,3,1
 tandartsen,Drachten,november 2026,12,Tandartsenpraktijk Fennepark,6,2,3,1
 tandartsen,Drachten,november 2026,12,Tandartspraktijk De Drait,5,0,3,2
 tandartsen,Drachten,november 2026,12,Dental Clinics Drachten,4,2,2,0
-tandartsen,Ede,november 2026,12,Tandarts Ede,5,3,2,0
-tandartsen,Ede,november 2026,12,Dental Clinics Ede,4,2,2,0
-tandartsen,Ede,november 2026,12,Ede Mondzorg,4,1,1,2
-tandartsen,Ede,november 2026,12,Dental365 Spoed Tandarts Ede,3,1,1,1
-tandartsen,Ede,november 2026,12,TandheelkundeHoek,3,1,2,0
-tandartsen,Ede,november 2026,12,Tandkliniek Hooghe Hoed,3,1,2,0
+tandartsen,Ede,december 2026,11,Tandarts Ede,7,3,2,2
+tandartsen,Ede,december 2026,11,Dental Clinics Ede,5,2,1,2
+tandartsen,Ede,december 2026,11,TandheelkundeHoek,4,1,2,1
+tandartsen,Ede,december 2026,11,Tandkliniek Hooghe Hoed,4,1,2,1
+tandartsen,Ede,december 2026,11,Dental365 Spoed Tandarts Ede,3,1,1,1
+tandartsen,Ede,december 2026,11,Ede Mondzorg,3,1,2,0
 tandartsen,Eindhoven,november 2026,12,VLIJT Tandartsen,7,3,2,2
 tandartsen,Eindhoven,november 2026,12,Tandartsen Voor Ons,5,2,1,2
 tandartsen,Eindhoven,november 2026,12,Tandartspraktijk Eindhoven (De Koppele),5,0,2,3
@@ -168,6 +187,12 @@ tandartsen,Pijnacker,november 2026,12,Tandheelkundig Centrum Pijnacker,7,2,2,3
 tandartsen,Pijnacker,november 2026,12,Dental Clinics Pijnacker,6,2,2,2
 tandartsen,Pijnacker,november 2026,12,Tandartspraktijk Ackerswoude,6,4,2,0
 tandartsen,Pijnacker,november 2026,12,Tandartsenpraktijk Pijnacker,3,0,1,2
+tandartsen,Purmerend,december 2026,12,Tandzorg Purmerend,9,2,4,3
+tandartsen,Purmerend,december 2026,12,Tandarts en Mondhygiënepraktijk Purmerend,7,3,3,1
+tandartsen,Purmerend,december 2026,12,Dental Clinics Purmerend,6,3,2,1
+tandartsen,Purmerend,december 2026,12,Weideveld Tandheelkunde,5,2,2,1
+tandartsen,Purmerend,december 2026,12,De Tandartspraktijk Purmerend,4,1,2,1
+tandartsen,Purmerend,december 2026,12,Tandartspraktijk Prins Dentalcare,4,2,2,0
 tandartsen,Rijsbergen,november 2026,12,Tandartspraktijk Roele,12,4,4,4
 tandartsen,Sittard,november 2026,12,Doppen Tandartsen,8,2,3,3
 tandartsen,Sittard,november 2026,12,SitTand,7,3,2,2
@@ -196,13 +221,12 @@ tandartsen,Utrecht,november 2026,12,Tandartspraktijk Top Lach,3,2,1,0
 tandartsen,Utrecht,november 2026,12,Maliekwartier Tandartsen,2,2,0,0
 tandartsen,Utrecht,november 2026,12,Studentist Utrecht,2,0,1,1
 tandartsen,Utrecht,november 2026,12,Tandartsspoedpraktijk Utrecht,2,1,0,1
-tandartsen,Venlo,november 2026,12,Tandartspraktijk Wermenbol,9,2,4,3
-tandartsen,Venlo,november 2026,12,Dental Clinics Venlo,6,1,3,2
-tandartsen,Venlo,november 2026,12,Dooper Tandartsen,5,2,3,0
-tandartsen,Venlo,november 2026,12,Botman Tandartsen,4,2,2,0
-tandartsen,Venlo,november 2026,12,Dental365 Spoedtandarts Venlo,3,1,1,1
-tandartsen,Venlo,november 2026,12,DentalZorg Venlo,3,2,1,0
-tandartsen,Venlo,november 2026,12,Tandartsenpraktijk Kwee & Dhore,3,2,0,1
+tandartsen,Venlo,december 2026,12,Dental Clinics Venlo,7,1,4,2
+tandartsen,Venlo,december 2026,12,Tandartspraktijk Wermenbol,6,2,3,1
+tandartsen,Venlo,december 2026,12,Dooper Tandartsen,5,1,3,1
+tandartsen,Venlo,december 2026,12,Dental365 Spoedtandarts Venlo,4,1,2,1
+tandartsen,Venlo,december 2026,12,Botman Tandartsen,3,2,1,0
+tandartsen,Venlo,december 2026,12,Tandartsenpraktijk Kwee & Dhore,3,2,0,1
 tandartsen,Vlaardingen,november 2026,12,Tandartspraktijk Vlaardingen Ambacht,10,4,4,2
 tandartsen,Vlaardingen,november 2026,12,Tandartsenpraktijk Vlaardingen-Oost,7,2,3,2
 tandartsen,Vlaardingen,november 2026,12,Hogendorp Dental,5,2,2,1

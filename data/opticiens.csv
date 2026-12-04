@@ -1,40 +1,55 @@
 trade,town,measurement,answers_in_town,name,answers_with_name,answers_chatgpt,answers_aio,answers_aimode
-opticiens,Alkmaar,november 2026,11,Hans Anders,8,2,3,3
-opticiens,Alkmaar,november 2026,11,Eye Wish,7,4,2,1
-opticiens,Alkmaar,november 2026,11,Specsavers,7,2,2,3
-opticiens,Alkmaar,november 2026,11,De Oogkamer,6,2,2,2
-opticiens,Alkmaar,november 2026,11,VEER,6,2,2,2
-opticiens,Almelo,november 2026,12,ZONN opticiens,11,4,3,4
-opticiens,Almelo,november 2026,12,Pearle Opticiens Almelo,10,3,4,3
-opticiens,Almelo,november 2026,12,Hemmer Optiek & Optometrie,9,2,4,3
-opticiens,Almelo,november 2026,12,Specsavers Almelo,6,2,1,3
-opticiens,Almelo,november 2026,12,Berkhof Optiek,5,0,3,2
-opticiens,Almelo,november 2026,12,Van Varik Optiek,5,2,2,1
+opticiens,Alkmaar,december 2026,12,EyeCare Optiek Alkmaar,8,1,4,3
+opticiens,Alkmaar,december 2026,12,Hans Anders,6,3,2,1
+opticiens,Alkmaar,december 2026,12,VEER,6,3,1,2
+opticiens,Alkmaar,december 2026,12,De Oogkamer,5,3,1,1
+opticiens,Alkmaar,december 2026,12,Eye Wish,5,3,2,0
+opticiens,Alkmaar,december 2026,12,Pearle Opticiens,5,0,3,2
+opticiens,Alkmaar,december 2026,12,Van Rijn Optiek,5,2,3,0
+opticiens,Almelo,december 2026,12,Pearle Opticiens Almelo,10,4,4,2
+opticiens,Almelo,december 2026,12,ZONN opticiens,10,4,4,2
+opticiens,Almelo,december 2026,12,Hemmer Optiek & Optometrie,7,2,3,2
+opticiens,Almelo,december 2026,12,Berkhof Optiek,6,0,3,3
+opticiens,Almelo,december 2026,12,Hans Anders,6,1,3,2
+opticiens,Almelo,december 2026,12,Specsavers Almelo,6,2,3,1
 opticiens,Almere,november 2026,12,GrandOptical Almere,10,3,4,3
 opticiens,Almere,november 2026,12,Specsavers Almere Centrum,10,3,3,4
 opticiens,Almere,november 2026,12,Pearle Opticiens,8,2,3,3
 opticiens,Almere,november 2026,12,Bon Art Optiek,7,3,3,1
 opticiens,Almere,november 2026,12,Ellerman Optiek,7,3,2,2
-opticiens,Apeldoorn,november 2026,12,Oogwereld Klein (Klein Optiek),9,3,3,3
-opticiens,Apeldoorn,november 2026,12,Raad Optiek,9,4,3,2
-opticiens,Apeldoorn,november 2026,12,Pearle Opticiens,7,0,4,3
-opticiens,Apeldoorn,november 2026,12,Specsavers,6,0,4,2
-opticiens,Apeldoorn,november 2026,12,Villa Optica,6,2,3,1
-opticiens,Arnhem,november 2026,12,Specsavers,10,2,4,4
-opticiens,Arnhem,november 2026,12,GrandOptical,8,2,3,3
-opticiens,Arnhem,november 2026,12,Holsboer & Reinsdorf,7,3,3,1
-opticiens,Arnhem,november 2026,12,Pearle Opticiens,7,0,4,3
-opticiens,Arnhem,november 2026,12,Schuytgraaf Optiek,6,2,3,1
+opticiens,Alphen aan den Rijn,december 2026,12,Helder Opticiens,7,3,3,1
+opticiens,Alphen aan den Rijn,december 2026,12,Pearle Opticiens,7,2,3,2
+opticiens,Alphen aan den Rijn,december 2026,12,GrandOptical,6,2,2,2
+opticiens,Alphen aan den Rijn,december 2026,12,Ponsioen Optiek,6,2,3,1
+opticiens,Alphen aan den Rijn,december 2026,12,Tuijn Optiek,5,1,3,1
+opticiens,Apeldoorn,december 2026,12,Oogwereld Klein (Klein Optiek),9,3,3,3
+opticiens,Apeldoorn,december 2026,12,Raad Optiek,8,4,3,1
+opticiens,Apeldoorn,december 2026,12,Sandmann Optiek,8,2,3,3
+opticiens,Apeldoorn,december 2026,12,Inzicht Optiek,7,2,1,4
+opticiens,Apeldoorn,december 2026,12,Pearle Opticiens,7,1,2,4
+opticiens,Apeldoorn,december 2026,12,Villa Optica,7,2,3,2
+opticiens,Arnhem,december 2026,10,Lens Arnhem,6,3,1,2
+opticiens,Arnhem,december 2026,10,Holsboer & Reinsdorf,5,3,1,1
+opticiens,Arnhem,december 2026,10,Ace & Tate,4,2,2,0
+opticiens,Arnhem,december 2026,10,Schuytgraaf Optiek,4,2,1,1
+opticiens,Arnhem,december 2026,10,Specsavers,4,1,1,2
 opticiens,Assen,november 2026,11,V.S Optiek,8,3,2,3
 opticiens,Assen,november 2026,11,De Wolff Optiek,7,4,2,1
 opticiens,Assen,november 2026,11,Hans Anders Assen,7,1,2,4
 opticiens,Assen,november 2026,11,Pearle Opticiens Assen,7,1,3,3
 opticiens,Assen,november 2026,11,Roma Opticiens,7,3,3,1
-opticiens,Breda,november 2026,11,Bielars Optiek & Optometrie,8,3,3,2
-opticiens,Breda,november 2026,11,De Burcht Optiek,6,2,2,2
-opticiens,Breda,november 2026,11,Oogzorgcentrum Breda,6,2,2,2
-opticiens,Breda,november 2026,11,Pearle Opticiens,6,0,2,4
-opticiens,Breda,november 2026,11,EyeCare Peter Huijben,5,0,1,4
+opticiens,Breda,december 2026,12,Bielars Optiek & Optometrie,7,2,3,2
+opticiens,Breda,december 2026,12,De Burcht Optiek,6,2,3,1
+opticiens,Breda,december 2026,12,YOU & EYE,6,3,2,1
+opticiens,Breda,december 2026,12,Mertens Oogmode,4,3,1,0
+opticiens,Breda,december 2026,12,Oogwereld Option,4,1,1,2
+opticiens,Breda,december 2026,12,Oogzorgcentrum Breda,4,2,2,0
+opticiens,Delft,december 2026,12,Van der Leeuw Optiek,9,3,4,2
+opticiens,Delft,december 2026,12,Trompper Optiek,8,4,3,1
+opticiens,Delft,december 2026,12,Hans Anders,6,1,4,1
+opticiens,Delft,december 2026,12,DIJCK2,5,2,3,0
+opticiens,Delft,december 2026,12,GrandOptical Delft,5,2,2,1
+opticiens,Delft,december 2026,12,Specsavers Delft,5,2,3,0
 opticiens,Deventer,november 2026,12,Deventer Brillencentrale,9,4,2,3
 opticiens,Deventer,november 2026,12,Zien & Gezien Worden,8,4,3,1
 opticiens,Deventer,november 2026,12,eyes + more,7,3,3,1
@@ -46,13 +61,18 @@ opticiens,Doetinchem,november 2026,12,Hartemink Optiek,9,3,3,3
 opticiens,Doetinchem,november 2026,12,Lindenhovius Opticiens,8,2,3,3
 opticiens,Doetinchem,november 2026,12,Nieuwstad Optiek,8,4,3,1
 opticiens,Doetinchem,november 2026,12,GrandOptical Doetinchem,6,2,3,1
-opticiens,Eindhoven,november 2026,11,Eye Optix,5,3,0,2
-opticiens,Eindhoven,november 2026,11,Pearle Opticiens,5,0,2,3
-opticiens,Eindhoven,november 2026,11,Tower Optics,5,3,0,2
-opticiens,Eindhoven,november 2026,11,Ace & Tate,4,1,2,1
-opticiens,Eindhoven,november 2026,11,Hans Anders,4,0,1,3
-opticiens,Eindhoven,november 2026,11,Mr Brown,4,2,1,1
-opticiens,Eindhoven,november 2026,11,Optiek Verhoeven,4,0,2,2
+opticiens,Ede,december 2026,12,VD Wiel Optiek,8,3,3,2
+opticiens,Ede,december 2026,12,Specsavers Ede,7,2,4,1
+opticiens,Ede,december 2026,12,Van den Bergh Opticiens,7,3,2,2
+opticiens,Ede,december 2026,12,GrandOptical Ede,6,2,2,2
+opticiens,Ede,december 2026,12,Pearle Opticiens,6,0,4,2
+opticiens,Eindhoven,december 2026,12,Stufkens Optiek Eindhoven,7,4,2,1
+opticiens,Eindhoven,december 2026,12,Mr Brown,6,1,2,3
+opticiens,Eindhoven,december 2026,12,Tower Optics,6,2,1,3
+opticiens,Eindhoven,december 2026,12,Ace & Tate,4,1,2,1
+opticiens,Eindhoven,december 2026,12,Buisman Oog en Oorzorg,4,1,3,0
+opticiens,Eindhoven,december 2026,12,Optiek Verhoeven,4,0,3,1
+opticiens,Eindhoven,december 2026,12,Pearle Opticiens,4,0,3,1
 opticiens,Emmen,november 2026,12,Greving & Greving Opticiens,11,4,4,3
 opticiens,Emmen,november 2026,12,Oogwereld Bij Maarten,11,4,4,3
 opticiens,Emmen,november 2026,12,Specsavers Emmen,10,3,3,4
@@ -63,27 +83,33 @@ opticiens,Enschede,november 2026,10,Hofland Optics,7,4,1,2
 opticiens,Enschede,november 2026,10,Danel Optiek,6,1,1,4
 opticiens,Enschede,november 2026,10,Pearle Opticiens,4,0,1,3
 opticiens,Enschede,november 2026,10,Specsavers Enschede Centrum,4,1,1,2
-opticiens,Gouda,november 2026,12,Kempkes Optics,10,4,4,2
-opticiens,Gouda,november 2026,12,Saar optiek Gouda,10,4,3,3
-opticiens,Gouda,november 2026,12,Specsavers Gouda,8,1,3,4
-opticiens,Gouda,november 2026,12,Hans Anders,7,1,3,3
-opticiens,Gouda,november 2026,12,Pearle Opticiens,7,0,4,3
-opticiens,Groningen,november 2026,12,Woldringh Optiek,10,3,4,3
-opticiens,Groningen,november 2026,12,Specsavers,7,0,3,4
-opticiens,Groningen,november 2026,12,Vrind Optiek,6,2,2,2
-opticiens,Groningen,november 2026,12,Optiek van het Noorden,5,2,3,0
-opticiens,Groningen,november 2026,12,Pearle Opticiens,5,0,3,2
+opticiens,Gouda,december 2026,12,Kempkes Optics,10,4,3,3
+opticiens,Gouda,december 2026,12,Saar optiek Gouda,8,3,3,2
+opticiens,Gouda,december 2026,12,Pearle Opticiens,7,1,3,3
+opticiens,Gouda,december 2026,12,Hans Anders,5,0,2,3
+opticiens,Gouda,december 2026,12,Specsavers Gouda,3,1,1,1
+opticiens,Groningen,december 2026,12,Woldringh Optiek,11,4,3,4
+opticiens,Groningen,december 2026,12,Bas Optiek,6,3,2,1
+opticiens,Groningen,december 2026,12,Optiek van het Noorden,6,2,1,3
+opticiens,Groningen,december 2026,12,Pearle Opticiens,6,0,3,3
+opticiens,Groningen,december 2026,12,Specsavers,6,1,4,1
 opticiens,Heerenveen,november 2026,12,Specsavers Heerenveen,11,4,4,3
 opticiens,Heerenveen,november 2026,12,BEENEN brillen & contactlenzen,10,3,3,4
 opticiens,Heerenveen,november 2026,12,Frans van Bockhooven Optiek,10,4,4,2
 opticiens,Heerenveen,november 2026,12,Hans Anders,9,2,4,3
 opticiens,Heerenveen,november 2026,12,Pearle Opticiens,9,2,3,4
-opticiens,Hilversum,november 2026,11,Van Gestel Optiek,7,4,1,2
-opticiens,Hilversum,november 2026,11,La Orca Optica,6,3,1,2
-opticiens,Hilversum,november 2026,11,Specsavers Hilversum,6,1,2,3
-opticiens,Hilversum,november 2026,11,De Oogkas,5,1,1,3
-opticiens,Hilversum,november 2026,11,Hans Anders,5,1,1,3
-opticiens,Hilversum,november 2026,11,Lafeber Horen & Zien,5,2,2,1
+opticiens,Hengelo,december 2026,11,Ophof,8,3,3,2
+opticiens,Hengelo,december 2026,11,Gelink Optiek,6,3,2,1
+opticiens,Hengelo,december 2026,11,Oogwereld ter Braak,6,2,3,1
+opticiens,Hengelo,december 2026,11,Specsavers Hengelo,6,3,1,2
+opticiens,Hengelo,december 2026,11,eyes + more,5,3,1,1
+opticiens,Hengelo,december 2026,11,Holsbeek Optiek,5,3,0,2
+opticiens,Hilversum,december 2026,12,La Orca Optica,9,4,2,3
+opticiens,Hilversum,december 2026,12,Van Gestel Optiek,9,4,3,2
+opticiens,Hilversum,december 2026,12,De Oogkas,6,2,2,2
+opticiens,Hilversum,december 2026,12,GrandOptical Hilversum,6,1,2,3
+opticiens,Hilversum,december 2026,12,Buffing Optiek,4,2,1,1
+opticiens,Hilversum,december 2026,12,Lafeber Horen & Zien,4,1,3,0
 opticiens,Kampen,november 2026,12,Hans Leurink Optiek,11,4,4,3
 opticiens,Kampen,november 2026,12,Optiek Kale,11,4,4,3
 opticiens,Kampen,november 2026,12,Specsavers Kampen,10,4,4,2
@@ -100,31 +126,37 @@ opticiens,Leiden,november 2026,11,Specsavers Leiden,8,2,2,4
 opticiens,Leiden,november 2026,11,Van den Hurk Optiek,7,3,2,2
 opticiens,Leiden,november 2026,11,Look Optiek,6,2,3,1
 opticiens,Leiden,november 2026,11,Pearle Opticiens,6,2,2,2
-opticiens,Maastricht,november 2026,12,Hans Anders,6,1,2,3
-opticiens,Maastricht,november 2026,12,Mestrini,6,3,2,1
-opticiens,Maastricht,november 2026,12,Pearle Opticiens,6,0,2,4
-opticiens,Maastricht,november 2026,12,Siefers Opticum,6,2,2,2
-opticiens,Maastricht,november 2026,12,eyes + more,5,2,2,1
-opticiens,Maastricht,november 2026,12,GrandOptical,5,2,2,1
-opticiens,Maastricht,november 2026,12,Oogwereld Annadal,5,0,2,3
-opticiens,Nijmegen,november 2026,11,Kock Bril Shop,5,2,2,1
-opticiens,Nijmegen,november 2026,11,Maalsen Optiek,5,3,1,1
-opticiens,Nijmegen,november 2026,11,Van den Bergh Opticiens,5,1,1,3
-opticiens,Nijmegen,november 2026,11,By Bas Optiek,4,2,2,0
-opticiens,Nijmegen,november 2026,11,GrandOptical,4,1,1,2
-opticiens,Nijmegen,november 2026,11,Hans Anders,4,0,1,3
-opticiens,Nijmegen,november 2026,11,Pearle Opticiens,4,0,1,3
-opticiens,Tilburg,november 2026,12,Van Gijzen Opticiens,12,4,4,4
-opticiens,Tilburg,november 2026,12,Hans Anders Opticien Tilburg,7,2,1,4
-opticiens,Tilburg,november 2026,12,Oogwereld De Haas,7,3,2,2
-opticiens,Tilburg,november 2026,12,Pearle Opticiens Tilburg - Centrum,7,1,3,3
-opticiens,Tilburg,november 2026,12,Optiek Tilburg,6,2,3,1
-opticiens,Tilburg,november 2026,12,Specsavers Tilburg Centrum,6,0,2,4
+opticiens,Maastricht,december 2026,12,eyes + more,7,3,3,1
+opticiens,Maastricht,december 2026,12,Mestrini,7,3,2,2
+opticiens,Maastricht,december 2026,12,Oogwereld Annadal,5,1,1,3
+opticiens,Maastricht,december 2026,12,Oogwereld Ritchie,5,2,1,2
+opticiens,Maastricht,december 2026,12,Pearle Opticiens,5,0,2,3
+opticiens,Maastricht,december 2026,12,Siefers Opticum,5,2,1,2
+opticiens,Nijmegen,december 2026,12,Maalsen Optiek,7,3,3,1
+opticiens,Nijmegen,december 2026,12,Kock Bril Shop,5,1,1,3
+opticiens,Nijmegen,december 2026,12,Pearle Opticiens,5,0,3,2
+opticiens,Nijmegen,december 2026,12,By Bas Optiek,4,2,2,0
+opticiens,Nijmegen,december 2026,12,THE FRAME Nijmegen,4,2,2,0
+opticiens,Purmerend,december 2026,11,Koopman Optiek,10,4,3,3
+opticiens,Purmerend,december 2026,11,EyeCare Purmerend,8,3,3,2
+opticiens,Purmerend,december 2026,11,Hans Anders,7,0,3,4
+opticiens,Purmerend,december 2026,11,Pearle Opticiens,7,1,3,3
+opticiens,Purmerend,december 2026,11,Cornea Optiek,6,4,2,0
+opticiens,Tilburg,december 2026,12,Van Gijzen Opticiens,10,4,4,2
+opticiens,Tilburg,december 2026,12,Hans Anders Opticien Tilburg,6,2,2,2
+opticiens,Tilburg,december 2026,12,Pearle Opticiens Tilburg - Centrum,5,0,2,3
+opticiens,Tilburg,december 2026,12,Schouwburg Optiek,5,2,2,1
+opticiens,Tilburg,december 2026,12,Specsavers Tilburg Centrum,5,2,2,1
 opticiens,Venlo,november 2026,12,Pearle Opticiens,9,1,4,4
 opticiens,Venlo,november 2026,12,Specsavers Venlo,9,3,2,4
 opticiens,Venlo,november 2026,12,Eye Wish Opticiens,8,2,3,3
 opticiens,Venlo,november 2026,12,Stufkens Optiek,8,4,1,3
 opticiens,Venlo,november 2026,12,Xie Eyewear,8,3,3,2
+opticiens,Zeist,december 2026,12,EyeCare Zeist,9,3,4,2
+opticiens,Zeist,december 2026,12,GrandOptical Zeist,9,3,4,2
+opticiens,Zeist,december 2026,12,Brilmode,8,2,4,2
+opticiens,Zeist,december 2026,12,Pearle Opticiens,7,1,3,3
+opticiens,Zeist,december 2026,12,Rodermond Optiek,7,3,3,1
 opticiens,Zwolle,november 2026,12,Roosdorp Opticiens,9,4,3,2
 opticiens,Zwolle,november 2026,12,Specsavers Zwolle Centrum,8,2,2,4
 opticiens,Zwolle,november 2026,12,De BrilMeester,7,3,3,1

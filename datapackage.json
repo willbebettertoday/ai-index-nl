@@ -1,8 +1,8 @@
 {
  "name": "sysenko-ai-index-nl-2026-11",
- "title": "Sysenko AI-index NL: which local businesses ChatGPT and Google AI name, November 2026",
+ "title": "Sysenko AI-index NL: which local businesses ChatGPT and Google AI name, December 2026",
  "description": "Counts of business names in ChatGPT, Google AI Overview and Google AI Mode answers to four fixed Dutch questions per town, for 18 trades. Names counted per answer and read by hand. One measurement, Nov 2026. Nederlands: aantal AI-antwoorden waarin een bedrijfsnaam voorkomt, per branche en plaats.",
- "version": "2026.11.0",
+ "version": "2026.12.0",
  "created": "2026-11-23",
  "homepage": "https://sysenko.com/ai-index/",
  "licenses": [
@@ -57,7 +57,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -111,7 +111,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -165,7 +165,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -219,7 +219,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -273,7 +273,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -327,7 +327,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -381,7 +381,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -435,7 +435,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -489,7 +489,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -543,7 +543,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -597,7 +597,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -651,7 +651,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -705,7 +705,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -759,7 +759,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -813,7 +813,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -867,7 +867,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -921,7 +921,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",
@@ -975,7 +975,7 @@
      {
       "name": "measurement",
       "type": "string",
-      "description": "edition label, e.g. november 2026"
+      "description": "edition label: december 2026 or november 2026 (newest measurement of the town)"
      },
      {
       "name": "answers_in_town",

@@ -36,11 +36,11 @@ slagers,Assen,november 2026,9,Slagerij Kruidhof,9,4,1,4
 slagers,Assen,november 2026,9,"Roelof Speelman, Keurslager",8,4,1,3
 slagers,Assen,november 2026,9,Aryana Slagerij,2,0,0,2
 slagers,Assen,november 2026,9,Het Vleesgilde,2,0,1,1
-slagers,Breda,november 2026,12,Slagerij Graumans,12,4,4,4
-slagers,Breda,november 2026,12,Slagerij Pieter Kling,11,4,3,4
-slagers,Breda,november 2026,12,Maison Moes Slagerij-Traiteur,7,1,3,3
-slagers,Breda,november 2026,12,Slagerij Merhaba,6,1,2,3
-slagers,Breda,november 2026,12,Slagerij De Groene Weg,4,2,2,0
+slagers,Breda,december 2026,12,Slagerij Graumans,11,4,4,3
+slagers,Breda,december 2026,12,Slagerij Pieter Kling,10,4,4,2
+slagers,Breda,december 2026,12,Maison Moes Slagerij-Traiteur,5,2,1,2
+slagers,Breda,december 2026,12,Slagerij De Groene Weg,4,1,2,1
+slagers,Breda,december 2026,12,Slagerij Merhaba,3,1,2,0
 slagers,Delft,november 2026,11,Slagerij Leo van Vliet,10,4,3,3
 slagers,Delft,november 2026,11,Keurslager Van Geest (Den Hoorn),8,3,3,2
 slagers,Delft,november 2026,11,Slagerij Verbree,7,0,3,4
@@ -53,6 +53,9 @@ slagers,Deventer,november 2026,11,Slagerij Melikoglu,7,3,2,2
 slagers,Deventer,november 2026,11,Slagerij Onur,6,2,2,2
 slagers,Deventer,november 2026,11,Bizim Slagerij,3,1,2,0
 slagers,Deventer,november 2026,11,Keurslager Harmsen,3,1,0,2
+slagers,Doetinchem,december 2026,12,Slagerij Bles,11,4,4,3
+slagers,Doetinchem,december 2026,12,Slagerij Viets,11,4,4,3
+slagers,Doetinchem,december 2026,12,Slagerij P. Derksen,6,4,1,1
 slagers,Ede,november 2026,11,Slagerij Pater,11,4,3,4
 slagers,Ede,november 2026,11,Het Schaffelaartje,10,4,3,3
 slagers,Ede,november 2026,11,Visser vlees,7,3,2,2
@@ -62,6 +65,11 @@ slagers,Eindhoven,november 2026,11,Keurslager Verberne,8,3,3,2
 slagers,Eindhoven,november 2026,11,Keurslager Danny Megens,7,2,3,2
 slagers,Eindhoven,november 2026,11,Slagerij Lelieveld,7,3,3,1
 slagers,Eindhoven,november 2026,11,Meat Upp,5,3,2,0
+slagers,Emmen,december 2026,11,Slagerij Loman,11,4,3,4
+slagers,Emmen,december 2026,11,Slagerij Bert Stanneveld,9,3,2,4
+slagers,Emmen,december 2026,11,Slagerij Al Oskan,6,1,2,3
+slagers,Emmen,december 2026,11,Jellema Keurslager,5,2,1,2
+slagers,Emmen,december 2026,11,Keurslager Bruins,5,2,1,2
 slagers,Enschede,november 2026,12,Busscher Slagerij,11,4,4,3
 slagers,Enschede,november 2026,12,Sanders Vers,8,3,3,2
 slagers,Enschede,november 2026,12,Slager Entrecote,8,2,3,3
@@ -79,6 +87,18 @@ slagers,Groningen,november 2026,12,De Stadsslager,7,4,3,0
 slagers,Groningen,november 2026,12,Just Meat Groningen,7,3,3,1
 slagers,Groningen,november 2026,12,De Wilde Slager,6,0,2,4
 slagers,Groningen,november 2026,12,Vleeshouwerij Rademarkt,6,3,1,2
+slagers,Harderwijk,december 2026,12,De Slagerthuiswinkel,12,4,4,4
+slagers,Harderwijk,december 2026,12,Slagerij Uit de Bosch,11,4,4,3
+slagers,Harderwijk,december 2026,12,De Turkse Slager,8,4,2,2
+slagers,Harderwijk,december 2026,12,Slagerij Atlas,3,0,2,1
+slagers,Heerenveen,december 2026,11,Keurslager van der Meer,10,4,3,3
+slagers,Heerenveen,december 2026,11,Keurslagerij Zijlstra,10,4,3,3
+slagers,Heerenveen,december 2026,11,Keurslagerij Spijkerman,4,3,1,0
+slagers,Helmond,december 2026,12,Slagerij Hagelaar,10,4,4,2
+slagers,Helmond,december 2026,12,Keurslager Goossens,9,4,4,1
+slagers,Helmond,december 2026,12,Slagerij Wilde,8,3,3,2
+slagers,Helmond,december 2026,12,Vleeschmeester Ronnie van Os,7,3,3,1
+slagers,Helmond,december 2026,12,Slagerij Sabir Kasabi,6,1,2,3
 slagers,Hengelo,november 2026,12,Keurslagerij Koekenberg,12,4,4,4
 slagers,Hengelo,november 2026,12,Beimer Winkel / Meat,8,2,2,4
 slagers,Hengelo,november 2026,12,Erve Groot Avest,8,2,3,3
@@ -99,6 +119,11 @@ slagers,Kampen,november 2026,9,De Slagerij van Campen,9,4,1,4
 slagers,Kampen,november 2026,9,Slagerij Norg,8,4,1,3
 slagers,Kampen,november 2026,9,Slagerij Alex van Ingen,3,3,0,0
 slagers,Kampen,november 2026,9,Slagerij Atakan,3,1,0,2
+slagers,Leeuwarden,december 2026,12,Kwaliteitsslagerij De Schrans,11,3,4,4
+slagers,Leeuwarden,december 2026,12,Huzumer Slager,9,3,3,3
+slagers,Leeuwarden,december 2026,12,Slagerij Velstra,9,4,3,2
+slagers,Leeuwarden,december 2026,12,Jelke Sipma uw slager,5,2,2,1
+slagers,Leeuwarden,december 2026,12,Keurslager Schreiber,5,1,2,2
 slagers,Nijmegen,november 2026,11,Slagerij Keller,10,4,3,3
 slagers,Nijmegen,november 2026,11,Slagerij 'De Groene Weg',9,4,2,3
 slagers,Nijmegen,november 2026,11,Slagerij Cor van Dijk,7,4,2,1

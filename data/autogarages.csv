@@ -93,6 +93,13 @@ autogarages,Culemborg,november 2026,12,Car Company Culemborg B.V.,4,3,1,0
 autogarages,Culemborg,november 2026,12,Autobedrijf Jan van Mourik & Zn,3,0,3,0
 autogarages,Culemborg,november 2026,12,Autobedrijf Kees de Leeuw B.V.,3,0,0,3
 autogarages,Culemborg,november 2026,12,Autobedrijf Kruft,3,1,0,2
+autogarages,Delft,december 2026,12,Delft Autogarage,10,4,4,2
+autogarages,Delft,december 2026,12,Autobedrijf ASD,5,2,2,1
+autogarages,Delft,december 2026,12,Auto Nassau,4,3,1,0
+autogarages,Delft,december 2026,12,Idenburg Car Solutions,4,1,2,1
+autogarages,Delft,december 2026,12,Autobedrijf DIGO,3,0,2,1
+autogarages,Delft,december 2026,12,CarProf Van der Tang Delft,3,2,1,0
+autogarages,Delft,december 2026,12,Garage Randstad,3,2,1,0
 autogarages,Den Helder,november 2026,10,Garagebedrijf Schram,7,3,2,2
 autogarages,Den Helder,november 2026,10,Autobedrijf Geha,5,3,1,1
 autogarages,Den Helder,november 2026,10,Autobedrijf De Fazant,4,4,0,0
@@ -137,6 +144,11 @@ autogarages,Emmen,november 2026,12,Autoservice Emmen,4,3,0,1
 autogarages,Emmen,november 2026,12,Autobedrijf De Car-rage,3,1,1,1
 autogarages,Emmen,november 2026,12,AutoMax Emmen,3,2,1,0
 autogarages,Emmen,november 2026,12,Autoservice Simon Hemmen,3,1,2,0
+autogarages,Enschede,december 2026,12,AutoService Dennie,8,3,3,2
+autogarages,Enschede,december 2026,12,ADI Autogarage,3,1,1,1
+autogarages,Enschede,december 2026,12,Autobedrijf Dedo,3,2,1,0
+autogarages,Enschede,december 2026,12,Bosch Car Service Bösing,3,2,1,0
+autogarages,Enschede,december 2026,12,Vakgarage Ter Riet,3,0,0,3
 autogarages,Ermelo,november 2026,12,Autobedrijf Schouten,9,2,4,3
 autogarages,Ermelo,november 2026,12,Auto Donkersgoed Ermelo,8,2,3,3
 autogarages,Ermelo,november 2026,12,Garage Mastenbroek Ermelo,7,3,3,1
@@ -147,11 +159,11 @@ autogarages,Etten-Leur,november 2026,12,Autobedrijf Knobel,9,3,3,3
 autogarages,Etten-Leur,november 2026,12,Automobielbedrijf De Rijk,8,3,2,3
 autogarages,Etten-Leur,november 2026,12,Bosch Car Service Boeren,7,2,2,3
 autogarages,Etten-Leur,november 2026,12,Autoservice Etten-Leur,5,2,2,1
-autogarages,Geldrop,november 2026,12,CarProf Slaats Geldrop,11,4,4,3
-autogarages,Geldrop,november 2026,12,Vakgarage Geldrop,10,3,4,3
-autogarages,Geldrop,november 2026,12,Autogarage Geldrop,7,2,2,3
-autogarages,Geldrop,november 2026,12,Car City Geldrop,7,3,3,1
-autogarages,Geldrop,november 2026,12,Autovakmeester Urkhoven,5,2,3,0
+autogarages,Geldrop,december 2026,12,Vakgarage Geldrop,11,4,3,4
+autogarages,Geldrop,december 2026,12,CarProf Slaats Geldrop,9,4,2,3
+autogarages,Geldrop,december 2026,12,Autogarage Geldrop,8,2,4,2
+autogarages,Geldrop,december 2026,12,Autovakmeester Urkhoven,5,2,2,1
+autogarages,Geldrop,december 2026,12,Car City Geldrop,4,2,2,0
 autogarages,Groningen,november 2026,12,Autobedrijf Kiers,4,2,2,0
 autogarages,Groningen,november 2026,12,CarProf ADG Groningen,4,2,1,1
 autogarages,Groningen,november 2026,12,Luka's Auto's,4,2,0,2
@@ -180,11 +192,11 @@ autogarages,Heerhugowaard,november 2026,12,Carteam Autoservice Zandhorst,6,2,2,2
 autogarages,Heerhugowaard,november 2026,12,Autoservice BVDS,5,3,2,0
 autogarages,Heerhugowaard,november 2026,12,Garage Ron Groen,5,1,3,1
 autogarages,Heerhugowaard,november 2026,12,Garage 55,4,3,0,1
-autogarages,Heerlen,november 2026,12,Garage Hugens,10,4,4,2
-autogarages,Heerlen,november 2026,12,Horsmans Auto Heerlen,7,2,2,3
-autogarages,Heerlen,november 2026,12,Thomassen Automotive,7,3,2,2
-autogarages,Heerlen,november 2026,12,Autoservice HSN,6,2,4,0
-autogarages,Heerlen,november 2026,12,AutoDiagnose Eric,5,2,2,1
+autogarages,Heerlen,december 2026,12,AutoFirst Garage Hugens,9,3,3,3
+autogarages,Heerlen,december 2026,12,Autoservice HSN,6,3,2,1
+autogarages,Heerlen,december 2026,12,Thomassen Automotive,6,3,2,1
+autogarages,Heerlen,december 2026,12,Autobedrijf Parkstad,4,1,1,2
+autogarages,Heerlen,december 2026,12,AutoDiagnose Eric,4,3,1,0
 autogarages,Hellevoetsluis,november 2026,11,Automotive Hellevoetsluis,11,4,3,4
 autogarages,Hellevoetsluis,november 2026,11,Vermaat Automotive,7,3,3,1
 autogarages,Hellevoetsluis,november 2026,11,P & B Autoservice,6,4,1,1
@@ -202,12 +214,19 @@ autogarages,Hengelo,november 2026,12,Auto Expert Peters,6,4,1,1
 autogarages,Hengelo,november 2026,12,Garage Lubbers,5,3,1,1
 autogarages,Hengelo,november 2026,12,Autobedrijf Isik,4,2,1,1
 autogarages,Hengelo,november 2026,12,Autobedrijf Yasar,4,1,2,1
-autogarages,Hoofddorp,november 2026,12,Autoservice Hoofddorp,10,4,4,2
-autogarages,Hoofddorp,november 2026,12,Vakgarage Time,7,3,2,2
-autogarages,Hoofddorp,november 2026,12,Autobedrijf Inteha,6,3,1,2
-autogarages,Hoofddorp,november 2026,12,Van Driel Automotive,5,3,2,0
-autogarages,Hoofddorp,november 2026,12,Auto in de Buurt,4,0,2,2
-autogarages,Hoofddorp,november 2026,12,Garage R. Biesheuvel,4,1,1,2
+autogarages,Hilversum,december 2026,12,Garage Buursink,9,4,3,2
+autogarages,Hilversum,december 2026,12,AutoFirst Eurocar het Gooi,6,2,3,1
+autogarages,Hilversum,december 2026,12,Jimmy's APK & Auto Onderhoud,6,3,1,2
+autogarages,Hilversum,december 2026,12,Bosch Car Service van Nieuwkerk,5,2,2,1
+autogarages,Hilversum,december 2026,12,Autobedrijf Tielen,4,0,3,1
+autogarages,Hilversum,december 2026,12,Wiggerts Autoservice,4,3,1,0
+autogarages,Hoofddorp,december 2026,12,Autoservice Hoofddorp,8,4,1,3
+autogarages,Hoofddorp,december 2026,12,Auto 2000 B.V.,4,2,2,0
+autogarages,Hoofddorp,december 2026,12,Autobedrijf Inteha,4,2,1,1
+autogarages,Hoofddorp,december 2026,12,Bosch Car Service Rivano,4,1,2,1
+autogarages,Hoofddorp,december 2026,12,AutoFirst Vreeken Occasion Center,3,0,1,2
+autogarages,Hoofddorp,december 2026,12,Garage R. Biesheuvel,3,1,0,2
+autogarages,Hoofddorp,december 2026,12,Vakgarage Time,3,1,1,1
 autogarages,Hoogezand,november 2026,12,Vakgarage Setz,12,4,4,4
 autogarages,Hoogezand,november 2026,12,Autobedrijf Gebr. Postema,11,4,3,4
 autogarages,Hoogezand,november 2026,12,Auto Garage Akkerman,9,4,2,3
@@ -269,12 +288,11 @@ autogarages,Nijmegen,november 2026,11,Autobedrijf Starfit,6,2,1,3
 autogarages,Nijmegen,november 2026,11,Garage Totalcare,5,3,2,0
 autogarages,Nijmegen,november 2026,11,Steffens Autoservice,5,2,1,2
 autogarages,Nijmegen,november 2026,11,Vakgarage Frank Pluym,3,2,1,0
-autogarages,Noordwijk,november 2026,11,Autofirst Hierck & Ten Bosch,8,4,2,2
-autogarages,Noordwijk,november 2026,11,Avant AutoService,8,2,2,4
-autogarages,Noordwijk,november 2026,11,VLVD Autoservice,6,1,2,3
-autogarages,Noordwijk,november 2026,11,Auto Rietbergen,5,3,1,1
-autogarages,Noordwijk,november 2026,11,Autolodge,5,2,0,3
-autogarages,Noordwijk,november 2026,11,Bosch Car Service Hoogeveen,5,3,2,0
+autogarages,Noordwijk,december 2026,12,AutoFirst Hierck & Ten Bosch,10,4,4,2
+autogarages,Noordwijk,december 2026,12,Auto Rietbergen,9,3,3,3
+autogarages,Noordwijk,december 2026,12,Avant AutoService,7,3,3,1
+autogarages,Noordwijk,december 2026,12,VLVD Autoservice,6,2,3,1
+autogarages,Noordwijk,december 2026,12,Bosch Car Service Hoogeveen,3,3,0,0
 autogarages,Nunspeet,november 2026,11,Bosch Car Service Van der Vegt,8,4,2,2
 autogarages,Nunspeet,november 2026,11,Auto Garant Nunspeet,4,3,1,0
 autogarages,Nunspeet,november 2026,11,Auto Remco,4,1,0,3
@@ -288,13 +306,11 @@ autogarages,Papendrecht,november 2026,12,Care 4 Cars,9,3,3,3
 autogarages,Papendrecht,november 2026,12,Garage Papendrecht,7,4,2,1
 autogarages,Papendrecht,november 2026,12,Service Only Papendrecht,7,3,2,2
 autogarages,Papendrecht,november 2026,12,A&G Autoservice,5,2,2,1
-autogarages,Purmerend,november 2026,12,Riro Techniek,8,4,4,0
-autogarages,Purmerend,november 2026,12,Bertus Beets,6,2,3,1
-autogarages,Purmerend,november 2026,12,Tuur's Garage,5,2,3,0
-autogarages,Purmerend,november 2026,12,AutoFirst Johan Meure,4,1,2,1
-autogarages,Purmerend,november 2026,12,Autoservice van OS,4,1,3,0
-autogarages,Purmerend,november 2026,12,Garage Purmerend,4,0,1,3
-autogarages,Purmerend,november 2026,12,Vakgarage Frikkee Purmerend,4,0,2,2
+autogarages,Purmerend,december 2026,12,Riro Techniek,10,4,4,2
+autogarages,Purmerend,december 2026,12,Bertus Beets,6,2,3,1
+autogarages,Purmerend,december 2026,12,Tuur's Garage,6,3,1,2
+autogarages,Purmerend,december 2026,12,AutoFirst Johan Meure,5,1,2,2
+autogarages,Purmerend,december 2026,12,Carteam Autobedrijf Garant,5,1,2,2
 autogarages,Roermond,november 2026,9,Vakgarage Lennaerts,7,3,1,3
 autogarages,Roermond,november 2026,9,APK-Direct,6,3,0,3
 autogarages,Roermond,november 2026,9,Autoservice Schijns,6,4,0,2
@@ -371,6 +387,12 @@ autogarages,Winterswijk,november 2026,12,CarProf Wikkerink Winterswijk,8,3,3,2
 autogarages,Winterswijk,november 2026,12,APK Scholten,5,2,2,1
 autogarages,Winterswijk,november 2026,12,Autobedrijf Meerdink,5,2,2,1
 autogarages,Winterswijk,november 2026,12,Beijers Automotive,5,1,2,2
+autogarages,Zeist,december 2026,12,Autobedrijf Redam B.V.,9,4,4,1
+autogarages,Zeist,december 2026,12,Autotechniek Zeist,8,4,3,1
+autogarages,Zeist,december 2026,12,ICM Auto's Zeist,8,4,3,1
+autogarages,Zeist,december 2026,12,Autobedrijf PECO,5,3,0,2
+autogarages,Zeist,december 2026,12,Autoservice de Aalscholver,3,0,2,1
+autogarages,Zeist,december 2026,12,Van der Sluijs Auto's,3,0,1,2
 autogarages,Zoetermeer,november 2026,11,G. van Wijk Auto,7,3,2,2
 autogarages,Zoetermeer,november 2026,11,Autoservice Ron Rehorst,6,2,2,2
 autogarages,Zoetermeer,november 2026,11,Vakgarage 't Hoekje,5,3,1,1

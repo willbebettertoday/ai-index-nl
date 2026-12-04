@@ -1,26 +1,41 @@
 trade,town,measurement,answers_in_town,name,answers_with_name,answers_chatgpt,answers_aio,answers_aimode
+hypotheekadviseurs,Alkmaar,december 2026,12,Hypotheek Visie,8,3,4,1
+hypotheekadviseurs,Alkmaar,december 2026,12,TopZeker Alkmaar,7,3,3,1
+hypotheekadviseurs,Alkmaar,december 2026,12,Van Bruggen,7,1,3,3
+hypotheekadviseurs,Alkmaar,december 2026,12,Vita Hypotheekadvies Alkmaar,6,4,2,0
+hypotheekadviseurs,Alkmaar,december 2026,12,Advitas,4,0,2,2
+hypotheekadviseurs,Alkmaar,december 2026,12,De Hypotheker Alkmaar,4,0,2,2
+hypotheekadviseurs,Almere,december 2026,12,Hypotheek Visie,8,4,3,1
+hypotheekadviseurs,Almere,december 2026,12,Miles Hypotheken,6,3,1,2
+hypotheekadviseurs,Almere,december 2026,12,De Hypotheekshop Almere,4,1,1,2
+hypotheekadviseurs,Almere,december 2026,12,De Hypotheker Almere,4,1,1,2
+hypotheekadviseurs,Almere,december 2026,12,Hypotheek Informatie Punt,4,3,1,0
+hypotheekadviseurs,Almere,december 2026,12,Rocket Hypotheken B.V,4,3,1,0
 hypotheekadviseurs,Alphen aan den Rijn,november 2026,9,De Hypotheker,7,2,1,4
 hypotheekadviseurs,Alphen aan den Rijn,november 2026,9,De Hypotheekshop Alphen aan den Rijn,6,3,1,2
 hypotheekadviseurs,Alphen aan den Rijn,november 2026,9,Freek Hypotheek,6,1,1,4
 hypotheekadviseurs,Alphen aan den Rijn,november 2026,9,Het HypotheekAdviesHuis,5,3,1,1
 hypotheekadviseurs,Alphen aan den Rijn,november 2026,9,All4finance Hypotheken-Verzekeringen Alphen aan den Rijn,4,2,1,1
 hypotheekadviseurs,Alphen aan den Rijn,november 2026,9,Schröder Hypotheek Advies,4,3,1,0
-hypotheekadviseurs,Apeldoorn,november 2026,12,De Hypotheker Apeldoorn,8,2,3,3
-hypotheekadviseurs,Apeldoorn,november 2026,12,Hypotheek Visie,7,3,3,1
-hypotheekadviseurs,Apeldoorn,november 2026,12,123Advies,6,4,1,1
-hypotheekadviseurs,Apeldoorn,november 2026,12,Van Bruggen,6,0,3,3
-hypotheekadviseurs,Apeldoorn,november 2026,12,Harms & Bakx,5,3,1,1
-hypotheekadviseurs,Bergen op Zoom,november 2026,12,Van Bruggen,9,3,3,3
-hypotheekadviseurs,Bergen op Zoom,november 2026,12,De Hypotheekshop Bergen op Zoom,8,2,4,2
-hypotheekadviseurs,Bergen op Zoom,november 2026,12,Vleugel Hypotheken,7,4,2,1
-hypotheekadviseurs,Bergen op Zoom,november 2026,12,De HypotheekFactory,6,3,1,2
-hypotheekadviseurs,Bergen op Zoom,november 2026,12,De Hypotheker Bergen op Zoom,6,0,3,3
-hypotheekadviseurs,Breda,november 2026,12,De Hypotheker Breda,8,0,4,4
-hypotheekadviseurs,Breda,november 2026,12,Hypotheek Visie,8,4,2,2
-hypotheekadviseurs,Breda,november 2026,12,Lorentzen Breda B.V,5,2,1,2
-hypotheekadviseurs,Breda,november 2026,12,AKC Advies,4,3,1,0
-hypotheekadviseurs,Breda,november 2026,12,Van Loon Verzekeringen,3,1,0,2
-hypotheekadviseurs,Breda,november 2026,12,Viisi Breda,3,2,1,0
+hypotheekadviseurs,Apeldoorn,december 2026,12,Hypotheek Visie,11,3,4,4
+hypotheekadviseurs,Apeldoorn,december 2026,12,Harms & Bakx,8,4,1,3
+hypotheekadviseurs,Apeldoorn,december 2026,12,123Advies,7,4,3,0
+hypotheekadviseurs,Apeldoorn,december 2026,12,De Hypotheker Apeldoorn,7,2,3,2
+hypotheekadviseurs,Apeldoorn,december 2026,12,Van Bruggen,5,1,3,1
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,Van Bruggen,10,3,4,3
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,De Hypotheekshop Bergen op Zoom,9,3,3,3
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,De Hypotheker Bergen op Zoom,8,2,3,3
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,De HypotheekFactory,6,2,3,1
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,Financieel Fit,4,0,3,1
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,Van Crugten Advies,4,3,1,0
+hypotheekadviseurs,Bergen op Zoom,december 2026,12,Vleugel Hypotheken,4,3,0,1
+hypotheekadviseurs,Breda,december 2026,12,Hypotheek Visie,8,4,3,1
+hypotheekadviseurs,Breda,december 2026,12,Lorentzen Breda B.V,8,4,4,0
+hypotheekadviseurs,Breda,december 2026,12,De Hypotheker Breda,5,0,3,2
+hypotheekadviseurs,Breda,december 2026,12,Huiskamer Hypotheken Breda,4,2,2,0
+hypotheekadviseurs,Breda,december 2026,12,AKC Advies,2,2,0,0
+hypotheekadviseurs,Breda,december 2026,12,Van Loon Verzekeringen,2,1,1,0
+hypotheekadviseurs,Breda,december 2026,12,Viisi Breda,2,1,1,0
 hypotheekadviseurs,Delft,november 2026,10,V&W Adviseurs,9,3,3,3
 hypotheekadviseurs,Delft,november 2026,10,De Hypotheker Delft,8,2,2,4
 hypotheekadviseurs,Delft,november 2026,10,De Hypotheekshop Delft,7,2,2,3
@@ -28,58 +43,67 @@ hypotheekadviseurs,Delft,november 2026,10,Mark Financiele Diensten BV,5,3,1,1
 hypotheekadviseurs,Delft,november 2026,10,Den Ouden Hypotheken,2,2,0,0
 hypotheekadviseurs,Delft,november 2026,10,Frits,2,0,1,1
 hypotheekadviseurs,Delft,november 2026,10,Huiskamer Hypotheken,2,1,1,0
-hypotheekadviseurs,Deventer,november 2026,11,Hypotheek Visie,10,4,2,4
-hypotheekadviseurs,Deventer,november 2026,11,123Advies Deventer,6,4,1,1
-hypotheekadviseurs,Deventer,november 2026,11,De Hypotheker Deventer,5,0,2,3
-hypotheekadviseurs,Deventer,november 2026,11,Van Bruggen,4,1,1,2
-hypotheekadviseurs,Deventer,november 2026,11,Bianco Hypotheken,3,1,1,1
-hypotheekadviseurs,Deventer,november 2026,11,De Hypotheekshop Deventer Centrum,3,1,2,0
-hypotheekadviseurs,Deventer,november 2026,11,Hypotheek Plan,3,1,2,0
-hypotheekadviseurs,Doetinchem,november 2026,11,Hypotheek Visie,10,3,3,4
-hypotheekadviseurs,Doetinchem,november 2026,11,De Hypotheekshop Doetinchem,9,3,3,3
-hypotheekadviseurs,Doetinchem,november 2026,11,De Hypotheker Doetinchem,9,2,3,4
-hypotheekadviseurs,Doetinchem,november 2026,11,Van Bruggen,9,4,3,2
-hypotheekadviseurs,Doetinchem,november 2026,11,Freriks Financieel Advies,2,1,1,0
-hypotheekadviseurs,Doetinchem,november 2026,11,Nobel Financieel Advies,2,1,0,1
-hypotheekadviseurs,Ede,november 2026,12,Hypotheek Visie,11,3,4,4
-hypotheekadviseurs,Ede,november 2026,12,De Hypotheekshop Ede,10,3,4,3
-hypotheekadviseurs,Ede,november 2026,12,Passie voor Financieel Advies,7,2,3,2
-hypotheekadviseurs,Ede,november 2026,12,De Hypotheker Ede,5,0,3,2
-hypotheekadviseurs,Ede,november 2026,12,Domicilie hypotheken & verzekeringen,4,1,3,0
-hypotheekadviseurs,Enschede,november 2026,9,Hypotheek Visie,7,3,1,3
-hypotheekadviseurs,Enschede,november 2026,9,Hollink Financieel Advies en Hypotheken,6,4,1,1
-hypotheekadviseurs,Enschede,november 2026,9,Van Bruggen,4,2,0,2
-hypotheekadviseurs,Enschede,november 2026,9,De Hypotheker Enschede,3,0,1,2
-hypotheekadviseurs,Enschede,november 2026,9,Hypotheeksteun,3,2,1,0
-hypotheekadviseurs,Gouda,november 2026,12,De Hypotheekshop Gouda,10,4,3,3
-hypotheekadviseurs,Gouda,november 2026,12,Hypotheek Visie,8,3,2,3
-hypotheekadviseurs,Gouda,november 2026,12,Vergeer Financieel Advies,7,4,2,1
-hypotheekadviseurs,Gouda,november 2026,12,De Hypotheker Gouda,6,0,3,3
-hypotheekadviseurs,Gouda,november 2026,12,Huiskamer hypotheken Gouda,5,3,1,1
-hypotheekadviseurs,Harderwijk,november 2026,11,De Hypotheker Harderwijk,10,3,3,4
-hypotheekadviseurs,Harderwijk,november 2026,11,De Hypotheekshop Harderwijk,9,4,3,2
-hypotheekadviseurs,Harderwijk,november 2026,11,Van Bruggen,7,4,1,2
-hypotheekadviseurs,Harderwijk,november 2026,11,Schutte Financieel Advies,5,2,1,2
-hypotheekadviseurs,Harderwijk,november 2026,11,Brandt Hypotheken & Assurantiën,3,3,0,0
-hypotheekadviseurs,Helmond,november 2026,11,Van Bruggen,7,2,2,3
-hypotheekadviseurs,Helmond,november 2026,11,De Hypotheekshop Helmond,6,1,3,2
-hypotheekadviseurs,Helmond,november 2026,11,Hypotheek Visie,6,2,1,3
-hypotheekadviseurs,Helmond,november 2026,11,De Hypotheker Helmond,5,0,3,2
-hypotheekadviseurs,Helmond,november 2026,11,Freek Hypotheek Helmond,3,1,2,0
-hypotheekadviseurs,Helmond,november 2026,11,Schaart Financieel Advies,3,2,0,1
-hypotheekadviseurs,Helmond,november 2026,11,Schampers Hypotheekadvies,3,1,0,2
-hypotheekadviseurs,Hengelo,november 2026,11,Hypotheek Visie,11,4,3,4
-hypotheekadviseurs,Hengelo,november 2026,11,Yfinance B.V. Hypotheken en Financieel advies,8,4,2,2
-hypotheekadviseurs,Hengelo,november 2026,11,De Hypotheker Hengelo,7,1,3,3
-hypotheekadviseurs,Hengelo,november 2026,11,Adfise,2,0,2,0
-hypotheekadviseurs,Hengelo,november 2026,11,Jähnig + ter Braak,2,0,1,1
-hypotheekadviseurs,Hengelo,november 2026,11,KESLER Hypotheken & Assurantien,2,2,0,0
-hypotheekadviseurs,Hengelo,november 2026,11,Sinior Hypotheken & Financieel Advies,2,1,1,0
-hypotheekadviseurs,Hilversum,november 2026,11,Hypotheek Visie,10,3,3,4
-hypotheekadviseurs,Hilversum,november 2026,11,De Hypotheker Hilversum,6,0,2,4
-hypotheekadviseurs,Hilversum,november 2026,11,De Hypotheekshop Hilversum Zuid,5,3,2,0
-hypotheekadviseurs,Hilversum,november 2026,11,A en S Financieel Adviseurs BV,4,2,1,1
-hypotheekadviseurs,Hilversum,november 2026,11,Viisi Hypotheken Hilversum,4,1,2,1
+hypotheekadviseurs,Deventer,december 2026,12,Hypotheek Visie,8,3,3,2
+hypotheekadviseurs,Deventer,december 2026,12,123Advies Deventer,5,3,2,0
+hypotheekadviseurs,Deventer,december 2026,12,De Hypotheker Deventer,4,0,2,2
+hypotheekadviseurs,Deventer,december 2026,12,Driehoek Hypotheek en Financieel Advies,4,3,1,0
+hypotheekadviseurs,Deventer,december 2026,12,Nico Hypotheken,4,2,1,1
+hypotheekadviseurs,Deventer,december 2026,12,Van Bruggen,4,2,1,1
+hypotheekadviseurs,Doetinchem,december 2026,12,De Hypotheekshop Doetinchem,8,3,3,2
+hypotheekadviseurs,Doetinchem,december 2026,12,De Hypotheker Doetinchem,8,1,4,3
+hypotheekadviseurs,Doetinchem,december 2026,12,Hypotheek Visie,8,3,3,2
+hypotheekadviseurs,Doetinchem,december 2026,12,Van Bruggen,7,3,3,1
+hypotheekadviseurs,Doetinchem,december 2026,12,Financieel Verder - Financieel Zeker,3,1,2,0
+hypotheekadviseurs,Ede,december 2026,12,Hypotheek Visie,9,3,3,3
+hypotheekadviseurs,Ede,december 2026,12,De Hypotheekshop Ede,8,3,2,3
+hypotheekadviseurs,Ede,december 2026,12,De Hypotheker Ede,7,1,3,3
+hypotheekadviseurs,Ede,december 2026,12,Diensten,5,3,0,2
+hypotheekadviseurs,Ede,december 2026,12,Bakker & Jansen Financieel Advies,4,2,1,1
+hypotheekadviseurs,Ede,december 2026,12,Domicilie Hypotheken,4,1,2,1
+hypotheekadviseurs,Eindhoven,december 2026,12,Hypotheek Visie,5,2,2,1
+hypotheekadviseurs,Eindhoven,december 2026,12,"AC CONSULTANTS, mortgages and insurance",3,3,0,0
+hypotheekadviseurs,Eindhoven,december 2026,12,Erik van Riet Hypotheekadviseur Eindhoven,3,2,0,1
+hypotheekadviseurs,Eindhoven,december 2026,12,NBG Hypotheken,3,0,0,3
+hypotheekadviseurs,Eindhoven,december 2026,12,Roots Financieel Advies,3,1,1,1
+hypotheekadviseurs,Enschede,december 2026,12,Hypotheek Visie,10,3,4,3
+hypotheekadviseurs,Enschede,december 2026,12,Hollink Financieel Advies en Hypotheken,7,4,3,0
+hypotheekadviseurs,Enschede,december 2026,12,De Hypotheker Enschede,6,0,2,4
+hypotheekadviseurs,Enschede,december 2026,12,Bonke Financieel Advies B.V,4,0,3,1
+hypotheekadviseurs,Enschede,december 2026,12,Jähnig + Ter Braak,4,2,2,0
+hypotheekadviseurs,Gouda,december 2026,12,De Hypotheekshop Gouda,8,2,4,2
+hypotheekadviseurs,Gouda,december 2026,12,Hypotheek Visie,8,4,3,1
+hypotheekadviseurs,Gouda,december 2026,12,Vergeer Financieel Advies,7,4,2,1
+hypotheekadviseurs,Gouda,december 2026,12,De Hypotheker Gouda,6,0,4,2
+hypotheekadviseurs,Gouda,december 2026,12,Huiskamer hypotheken Gouda,3,3,0,0
+hypotheekadviseurs,Groningen,december 2026,12,Het Florijnhuys,7,3,1,3
+hypotheekadviseurs,Groningen,december 2026,12,Hypotheek Visie,7,3,2,2
+hypotheekadviseurs,Groningen,december 2026,12,Hypotheek Plan,6,3,1,2
+hypotheekadviseurs,Groningen,december 2026,12,Scherp Financieel Advies,6,2,2,2
+hypotheekadviseurs,Groningen,december 2026,12,Daleman & De Jong,5,4,1,0
+hypotheekadviseurs,Harderwijk,december 2026,12,De Hypotheker Harderwijk,11,4,3,4
+hypotheekadviseurs,Harderwijk,december 2026,12,De Hypotheekshop Harderwijk,9,3,2,4
+hypotheekadviseurs,Harderwijk,december 2026,12,Brandt Hypotheken & Assurantiën,5,2,2,1
+hypotheekadviseurs,Harderwijk,december 2026,12,Van Bruggen,5,2,2,1
+hypotheekadviseurs,Harderwijk,december 2026,12,Midden Nederland Hypotheken,3,2,1,0
+hypotheekadviseurs,Harderwijk,december 2026,12,NBG Hypotheken Harderwijk,3,0,1,2
+hypotheekadviseurs,Harderwijk,december 2026,12,Schutte Financieel Advies,3,1,1,1
+hypotheekadviseurs,Helmond,december 2026,12,Hypotheek Visie,8,4,1,3
+hypotheekadviseurs,Helmond,december 2026,12,De Hypotheekshop Helmond,7,2,3,2
+hypotheekadviseurs,Helmond,december 2026,12,De Hypotheker Helmond,6,0,2,4
+hypotheekadviseurs,Helmond,december 2026,12,Van Bruggen,5,0,2,3
+hypotheekadviseurs,Helmond,december 2026,12,Schaart Financieel Advies,4,2,1,1
+hypotheekadviseurs,Hengelo,december 2026,12,Hypotheek Visie,10,4,3,3
+hypotheekadviseurs,Hengelo,december 2026,12,Yfinance B.V. Hypotheken en Financieel advies,9,4,4,1
+hypotheekadviseurs,Hengelo,december 2026,12,De Hypotheker Hengelo,7,2,3,2
+hypotheekadviseurs,Hengelo,december 2026,12,Adfise,3,0,2,1
+hypotheekadviseurs,Hengelo,december 2026,12,HypotheekCompany Hengelo,3,0,1,2
+hypotheekadviseurs,Hengelo,december 2026,12,Hypotheken Hengelo,3,1,2,0
+hypotheekadviseurs,Hengelo,december 2026,12,Jähnig + ter Braak,3,0,2,1
+hypotheekadviseurs,Hilversum,december 2026,12,Hypotheek Visie,9,4,2,3
+hypotheekadviseurs,Hilversum,december 2026,12,A en S Financieel Adviseurs BV,7,2,4,1
+hypotheekadviseurs,Hilversum,december 2026,12,De Hypotheekshop Hilversum Zuid,7,4,2,1
+hypotheekadviseurs,Hilversum,december 2026,12,De Hypotheker Hilversum,5,0,3,2
+hypotheekadviseurs,Hilversum,december 2026,12,Viisi Hypotheken Hilversum,5,3,1,1
 hypotheekadviseurs,Hoorn,november 2026,11,De Hypotheekshop Hoorn,8,3,2,3
 hypotheekadviseurs,Hoorn,november 2026,11,De Hypotheker Hoorn,7,0,3,4
 hypotheekadviseurs,Hoorn,november 2026,11,Hypotheek Visie,7,2,2,3
@@ -90,38 +114,41 @@ hypotheekadviseurs,Kampen,november 2026,12,Slomp Verzekeringen en Hypotheken Kam
 hypotheekadviseurs,Kampen,november 2026,12,De Hypotheker Kampen,8,0,4,4
 hypotheekadviseurs,Kampen,november 2026,12,Harms & Bakx,8,4,3,1
 hypotheekadviseurs,Kampen,november 2026,12,Terpstra Hypotheken,6,4,2,0
-hypotheekadviseurs,Leiden,november 2026,9,Hypotheek Visie,9,3,2,4
-hypotheekadviseurs,Leiden,november 2026,9,De Hypotheekshop,6,2,1,3
-hypotheekadviseurs,Leiden,november 2026,9,De Hypotheker Leiden,5,0,1,4
-hypotheekadviseurs,Leiden,november 2026,9,Van Bruggen,4,0,2,2
-hypotheekadviseurs,Leiden,november 2026,9,Blink Hypotheken,3,3,0,0
-hypotheekadviseurs,Leiden,november 2026,9,Buro SEB,3,3,0,0
-hypotheekadviseurs,Oss,november 2026,11,Hypotheek Visie,9,3,2,4
-hypotheekadviseurs,Oss,november 2026,11,De Hypotheekshop Oss,8,4,1,3
-hypotheekadviseurs,Oss,november 2026,11,De Hypotheker Oss,8,2,2,4
-hypotheekadviseurs,Oss,november 2026,11,Finaforte,2,0,1,1
-hypotheekadviseurs,Oss,november 2026,11,Kremzer Advies,2,1,1,0
-hypotheekadviseurs,Oss,november 2026,11,Van der Aa Financieel Adviseurs Oss,2,1,1,0
-hypotheekadviseurs,Oss,november 2026,11,VCL adviesgroep Oss,2,0,2,0
-hypotheekadviseurs,Purmerend,november 2026,10,De Hypotheekshop,8,3,2,3
-hypotheekadviseurs,Purmerend,november 2026,10,De Hypotheker Purmerend,7,1,2,4
-hypotheekadviseurs,Purmerend,november 2026,10,Hypotheek Visie,6,3,2,1
-hypotheekadviseurs,Purmerend,november 2026,10,Vita Hypotheekadvies Purmerend,6,3,2,1
-hypotheekadviseurs,Purmerend,november 2026,10,Van Bruggen,5,2,1,2
-hypotheekadviseurs,Roosendaal,november 2026,12,De Hypotheekshop Roosendaal,9,2,4,3
-hypotheekadviseurs,Roosendaal,november 2026,12,Financiële Meesters,9,4,3,2
-hypotheekadviseurs,Roosendaal,november 2026,12,Financial Shop,6,3,2,1
-hypotheekadviseurs,Roosendaal,november 2026,12,De Hypotheker Roosendaal,5,0,3,2
-hypotheekadviseurs,Roosendaal,november 2026,12,Adviseur Roy Kort,4,3,1,0
-hypotheekadviseurs,Roosendaal,november 2026,12,Huiskamer Hypotheken,4,3,1,0
-hypotheekadviseurs,Roosendaal,november 2026,12,Van Bruggen,4,2,1,1
-hypotheekadviseurs,Veenendaal,november 2026,10,Hypotheek Visie,8,3,2,3
-hypotheekadviseurs,Veenendaal,november 2026,10,Het Groene Huis,6,3,2,1
-hypotheekadviseurs,Veenendaal,november 2026,10,Het HypotheekAdviesHuis,4,2,1,1
-hypotheekadviseurs,Veenendaal,november 2026,10,De Hypotheker Veenendaal,3,0,1,2
-hypotheekadviseurs,Veenendaal,november 2026,10,MKB Hypotheken,3,1,1,1
-hypotheekadviseurs,Veenendaal,november 2026,10,Van Bruggen,3,1,0,2
-hypotheekadviseurs,Veenendaal,november 2026,10,Willemsen & Wij,3,0,2,1
+hypotheekadviseurs,Leiden,december 2026,11,Hypotheek Visie,8,4,2,2
+hypotheekadviseurs,Leiden,december 2026,11,De Hypotheekshop,7,3,3,1
+hypotheekadviseurs,Leiden,december 2026,11,Blink Hypotheken,5,4,1,0
+hypotheekadviseurs,Leiden,december 2026,11,De Hypotheker Leiden,4,0,2,2
+hypotheekadviseurs,Leiden,december 2026,11,Buro SEB,3,3,0,0
+hypotheekadviseurs,Leiden,december 2026,11,Van Bruggen,3,0,2,1
+hypotheekadviseurs,Nijmegen,december 2026,12,Hypotheek Visie,8,3,3,2
+hypotheekadviseurs,Nijmegen,december 2026,12,De Hypotheker,7,1,3,3
+hypotheekadviseurs,Nijmegen,december 2026,12,Nimma Hypotheken,6,2,3,1
+hypotheekadviseurs,Nijmegen,december 2026,12,Financiële Meesters Nijmegen,5,2,3,0
+hypotheekadviseurs,Nijmegen,december 2026,12,De Hypotheekshop Nijmegen,3,1,2,0
+hypotheekadviseurs,Nijmegen,december 2026,12,Het Financieel Advies,3,3,0,0
+hypotheekadviseurs,Oss,december 2026,12,Hypotheek Visie,10,4,4,2
+hypotheekadviseurs,Oss,december 2026,12,De Hypotheekshop Oss,7,3,2,2
+hypotheekadviseurs,Oss,december 2026,12,De Hypotheker Oss,7,2,3,2
+hypotheekadviseurs,Oss,december 2026,12,VCL adviesgroep Oss,3,1,2,0
+hypotheekadviseurs,Oss,december 2026,12,Kremzer Advies,2,2,0,0
+hypotheekadviseurs,Oss,december 2026,12,Van der Krabben Hypotheken,2,0,2,0
+hypotheekadviseurs,Purmerend,december 2026,12,De Hypotheker Purmerend,8,2,3,3
+hypotheekadviseurs,Purmerend,december 2026,12,Hypotheek Visie,8,3,3,2
+hypotheekadviseurs,Purmerend,december 2026,12,De Hypotheekshop,5,3,1,1
+hypotheekadviseurs,Purmerend,december 2026,12,Van Bruggen,5,2,2,1
+hypotheekadviseurs,Purmerend,december 2026,12,NBG Hypotheken,2,0,0,2
+hypotheekadviseurs,Purmerend,december 2026,12,Sopar Hypotheken Purmerend,2,2,0,0
+hypotheekadviseurs,Purmerend,december 2026,12,Vita Hypotheekadvies Purmerend,2,1,1,0
+hypotheekadviseurs,Roosendaal,december 2026,12,Financiële Meesters,11,4,4,3
+hypotheekadviseurs,Roosendaal,december 2026,12,De Hypotheekshop Roosendaal,8,2,4,2
+hypotheekadviseurs,Roosendaal,december 2026,12,Huiskamer Hypotheken,7,3,3,1
+hypotheekadviseurs,Roosendaal,december 2026,12,Van Bruggen,6,2,3,1
+hypotheekadviseurs,Roosendaal,december 2026,12,De Hypotheker Roosendaal,5,1,3,1
+hypotheekadviseurs,Veenendaal,december 2026,12,Hypotheek Visie,10,3,4,3
+hypotheekadviseurs,Veenendaal,december 2026,12,De Hypotheker Veenendaal,6,0,3,3
+hypotheekadviseurs,Veenendaal,december 2026,12,Het HypotheekAdviesHuis,5,3,2,0
+hypotheekadviseurs,Veenendaal,december 2026,12,Jan Zegers Hypotheken & Makelaardij,5,2,2,1
+hypotheekadviseurs,Veenendaal,december 2026,12,MKB Hypotheken,5,2,2,1
 hypotheekadviseurs,Waalwijk,november 2026,12,De Hypotheekshop Waalwijk,10,4,3,3
 hypotheekadviseurs,Waalwijk,november 2026,12,De Hypotheker Waalwijk,10,2,4,4
 hypotheekadviseurs,Waalwijk,november 2026,12,Van de Mierden,10,3,4,3
@@ -132,10 +159,14 @@ hypotheekadviseurs,Woerden,november 2026,11,Opmaat financieel adviseurs,8,3,3,2
 hypotheekadviseurs,Woerden,november 2026,11,Hypotheek Discount,5,3,2,0
 hypotheekadviseurs,Woerden,november 2026,11,Woerd Financiële Diensten,5,1,1,3
 hypotheekadviseurs,Woerden,november 2026,11,Adriaan Advies,3,0,1,2
-hypotheekadviseurs,Zeist,november 2026,11,Hypotheek Visie,10,4,2,4
-hypotheekadviseurs,Zeist,november 2026,11,De Hypotheker Zeist,6,2,1,3
-hypotheekadviseurs,Zeist,november 2026,11,HypotheekVakman,6,4,2,0
-hypotheekadviseurs,Zeist,november 2026,11,Schinkel Financieel Advies,4,1,2,1
-hypotheekadviseurs,Zeist,november 2026,11,Schenkels Financieel Advies,3,2,0,1
-hypotheekadviseurs,Zeist,november 2026,11,Thiadens Advies,3,1,1,1
-hypotheekadviseurs,Zeist,november 2026,11,Van Bruggen,3,1,0,2
+hypotheekadviseurs,Zeist,december 2026,12,Hypotheek Visie,12,4,4,4
+hypotheekadviseurs,Zeist,december 2026,12,De Hypotheker Zeist,10,2,4,4
+hypotheekadviseurs,Zeist,december 2026,12,HypotheekVakman,9,4,3,2
+hypotheekadviseurs,Zeist,december 2026,12,Schenkels Financieel Advies,6,2,2,2
+hypotheekadviseurs,Zeist,december 2026,12,Finament B.V,4,3,1,0
+hypotheekadviseurs,Zwolle,december 2026,12,De Financiële Alliantie,9,4,3,2
+hypotheekadviseurs,Zwolle,december 2026,12,Hypotheek Visie,9,4,2,3
+hypotheekadviseurs,Zwolle,december 2026,12,De Hypotheekshop Zwolle Centrum,8,3,3,2
+hypotheekadviseurs,Zwolle,december 2026,12,De Hypotheker Zwolle,5,0,3,2
+hypotheekadviseurs,Zwolle,december 2026,12,Frits,3,0,1,2
+hypotheekadviseurs,Zwolle,december 2026,12,Viisi Zwolle,3,2,1,0
